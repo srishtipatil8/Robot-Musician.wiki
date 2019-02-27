@@ -26,13 +26,13 @@
 |3|Sub System 3|
 
 Interaction details
-![](https://user-images.githubusercontent.com/47130902/53479340-d9831100-3a9e-11e9-8b15-d3656bae1c6e.PNG)
+![](https://user-images.githubusercontent.com/47130902/53509363-a31ab580-3ae1-11e9-824a-023af9096a33.PNG)
 ### Explaination: 
 By Controlling the bot using remote the amount of power supplied ic controlled.By sending the signal through the remote we can give command to the bot. 
+![](https://user-images.githubusercontent.com/47130902/53509383-add54a80-3ae1-11e9-9260-936ff33a0ce6.PNG)
 
-![](https://user-images.githubusercontent.com/47130902/53479354-e142b580-3a9e-11e9-9c4e-b0e4a75a4e18.PNG)
 ### Explaination:
 After the completion of required function Signal is sent to the notifiction sub system.This is done through the wires.
-![](https://user-images.githubusercontent.com/47130902/53479364-e6076980-3a9e-11e9-922d-97d37eceddb6.PNG)
+![](https://user-images.githubusercontent.com/47130902/53509397-b4fc5880-3ae1-11e9-812b-127b0a21ab90.PNG)
 ### Explaination:
 The power supply and signals to perform various functions.

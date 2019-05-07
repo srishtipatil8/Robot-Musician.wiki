@@ -9,11 +9,8 @@
 
 •Repetition of music
 
-•Shuffling
-
 •Changing of music
  ### sub system 3
-•Notification
 
 •Vertical movement(Finger movement)
 
@@ -25,7 +22,7 @@
 |2|Sub System 2|
 |3|Sub System 3|
 
-Interaction details
+## Interaction details
 ![](https://user-images.githubusercontent.com/47130902/53509363-a31ab580-3ae1-11e9-824a-023af9096a33.PNG)
 ### Explaination: 
 By Controlling the bot using remote the amount of power supplied ic controlled.By sending the signal through the remote we can give command to the bot. 
